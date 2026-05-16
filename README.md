@@ -68,8 +68,4 @@ The analysis reveals:
 - User attribute correlation studies
 - Influence propagation analysis
 
-## Author
-Rakshit Verma (Student Number: GH1023768)
 
-## Academic Context
-This project was submitted as part of the Data Driven Strategic Decision Making module (B107) at GISMA Business School, University of Applied Sciences.
